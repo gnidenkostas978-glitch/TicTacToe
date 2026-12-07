@@ -1,0 +1,14 @@
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\NoughtsCrosses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\NoughtsCrosses.AssemblyInfoInputs.cache
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\NoughtsCrosses.AssemblyInfo.cs
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\NoughtsCrosses.csproj.CoreCompileInputs.cache
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\bin\Debug\net10.0\NoughtsCrosses.exe
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\bin\Debug\net10.0\NoughtsCrosses.deps.json
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\bin\Debug\net10.0\NoughtsCrosses.runtimeconfig.json
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\bin\Debug\net10.0\NoughtsCrosses.dll
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\bin\Debug\net10.0\NoughtsCrosses.pdb
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\NoughtsCrosses.dll
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\refint\NoughtsCrosses.dll
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\NoughtsCrosses.pdb
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\NoughtsCrosses.genruntimeconfig.cache
+C:\Users\Стас\Downloads\TicTacToe\TicTacToe\obj\Debug\net10.0\ref\NoughtsCrosses.dll

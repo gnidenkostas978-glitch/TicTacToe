@@ -1,0 +1,44 @@
+{
+  "Users": [
+    {
+      "Id": 1,
+      "Username": "\u0412\u0410\u0421\u042C",
+      "PasswordHash": "aEZQazYaz0hVGfdQ\u002Bg53Ew==:suuQ0BsyC7XKFG\u002BDkWpvO6nzaqKz5wckgMwnZ96UFKk=",
+      "Rating": 1025
+    }
+  ],
+  "Games": [
+    {
+      "UserId": 1,
+      "Difficulty": 1,
+      "Result": 2,
+      "RatingChange": 10,
+      "RatingAfter": 1010,
+      "PlayedAt": "2026-11-30T14:08:11.3578974+02:00"
+    },
+    {
+      "UserId": 1,
+      "Difficulty": 0,
+      "Result": 0,
+      "RatingChange": 10,
+      "RatingAfter": 1020,
+      "PlayedAt": "2026-11-30T14:08:35.44334+02:00"
+    },
+    {
+      "UserId": 1,
+      "Difficulty": 1,
+      "Result": 2,
+      "RatingChange": 10,
+      "RatingAfter": 1030,
+      "PlayedAt": "2026-11-30T14:15:54.9865697+02:00"
+    },
+    {
+      "UserId": 1,
+      "Difficulty": 1,
+      "Result": 1,
+      "RatingChange": -5,
+      "RatingAfter": 1025,
+      "PlayedAt": "2026-11-30T14:16:42.9851784+02:00"
+    }
+  ]
+}

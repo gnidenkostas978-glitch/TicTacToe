@@ -1,0 +1,4 @@
+bin/
+obj/
+database.json
+.vs/

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NoughtsCrosses")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38349d82fb8cca19de1f945b5de6981964a14508")]
 [assembly: System.Reflection.AssemblyProductAttribute("NoughtsCrosses")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NoughtsCrosses")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -5,6 +5,12 @@
       "Username": "\u0412\u0410\u0421\u042C",
       "PasswordHash": "aEZQazYaz0hVGfdQ\u002Bg53Ew==:suuQ0BsyC7XKFG\u002BDkWpvO6nzaqKz5wckgMwnZ96UFKk=",
       "Rating": 1025
+    },
+    {
+      "Id": 2,
+      "Username": "stas",
+      "PasswordHash": "R75ziVMGisQUh/OnjMmj1Q==:XK6RxYQWLMf5IhPeAZlXXubyTSyD1ZRKAJdVslAg0dc=",
+      "Rating": 995
     }
   ],
   "Games": [
@@ -39,6 +45,14 @@
       "RatingChange": -5,
       "RatingAfter": 1025,
       "PlayedAt": "2026-11-30T14:16:42.9851784+02:00"
+    },
+    {
+      "UserId": 2,
+      "Difficulty": 1,
+      "Result": 1,
+      "RatingChange": -5,
+      "RatingAfter": 995,
+      "PlayedAt": "2026-12-14T02:35:41.8844768+02:00"
     }
   ]
 }

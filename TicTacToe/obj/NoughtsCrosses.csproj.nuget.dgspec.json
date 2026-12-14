@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Стас\\Downloads\\TicTacToe\\TicTacToe\\NoughtsCrosses.csproj": {}
+    "C:\\Users\\Стас\\Desktop\\TicTacToe-new\\TicTacToe\\NoughtsCrosses.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Стас\\Downloads\\TicTacToe\\TicTacToe\\NoughtsCrosses.csproj": {
+    "C:\\Users\\Стас\\Desktop\\TicTacToe-new\\TicTacToe\\NoughtsCrosses.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Стас\\Downloads\\TicTacToe\\TicTacToe\\NoughtsCrosses.csproj",
+        "projectUniqueName": "C:\\Users\\Стас\\Desktop\\TicTacToe-new\\TicTacToe\\NoughtsCrosses.csproj",
         "projectName": "NoughtsCrosses",
-        "projectPath": "C:\\Users\\Стас\\Downloads\\TicTacToe\\TicTacToe\\NoughtsCrosses.csproj",
+        "projectPath": "C:\\Users\\Стас\\Desktop\\TicTacToe-new\\TicTacToe\\NoughtsCrosses.csproj",
         "packagesPath": "C:\\Users\\Стас\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Стас\\Downloads\\TicTacToe\\TicTacToe\\obj\\",
+        "outputPath": "C:\\Users\\Стас\\Desktop\\TicTacToe-new\\TicTacToe\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Стас\\AppData\\Roaming\\NuGet\\NuGet.Config",
